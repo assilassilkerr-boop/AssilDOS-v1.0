@@ -2,6 +2,9 @@
 
 AssilDOS is a minimal 16-bit real-mode Disk Operating System kernel inspired by the foundational architecture of FreeDOS. Written entirely in x86 Assembly, it manages low-level CPU state initialization, implements a custom interactive command line interface (CLI), and exposes the standard `int 0x21` system service multiplexer vector for user-space automation.
 
+## activity 
+AssilDOS v1.0 is no longer active and replaced by AssilOS 1.2
+
 ## 🧠 System Architecture Overview
 
 AssilDOS structures real-mode conventional memory boundaries safely to maximize transient program execution space while providing core operating services.
