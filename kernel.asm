@@ -2,7 +2,7 @@
         ; AssilDOS Operating System Kernel Core
         ; Inspired by FreeDOS Architecture
         ;
-        ; Licensed under BSD-2-Clause.
+        ; Licensed under BSD-2-Clause license.
         ; by Assil Kerr
         ;
 
